@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>с наступающим 2к27!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #1a0d16;
+      color: #fdf2f8;
+      font-family: 'Press Start 2P', monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .card {
+      background-color: #2b1624;
+      border: 4px solid #f472b6;
+      box-shadow: 8px 8px 0px #be185d;
+      padding: 40px 25px;
+      max-width: 600px;
+      margin: 20px;
+    }
+
+    .tree {
+      color: #fbcfe8
+      font-size: 40px;
+      margin-bottom: 20px;
+      animation: bounce 1.5s infinite alternate;
+    }
+
+    h1 {
+      color: #f9a8d4;
+      font-size: 24px;
+      line-height: 1.5;
+      margin-bottom: 25px;
+      text-shadow: 3px 3px 0px #9d174d;
+    }
+
+    p {
+      font-size: 13px;
+      line-height: 1.8;
+      color: #fce7f3;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #ec4899;
+      color: #fff1f2;
+      text-decoration: none;
+      font-family: 'Press Start 2P', monospace;
+      font-size: 12px;
+      padding: 15px 20px;
+      border: 3px solid #fbcfe8;
+      box-shadow: 4px 4px 0px #831843;
+      cursor: pointer;
+    }
+
+    .btn:active {
+      transform: translate(4px, 4px);
+      box-shadow: none;
+    }
+
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="tree">Маша</div>
+    <h1>с наступающим новым годом !!</h1>
+    <p>
+     
+      приветт. в общем, мне захотелось тебе подарок на нг сделать, но так как я не могу физически его подарить, я решил тебе купить этот домен для твоей игры (и не только) на год :) у тебя в grok build вроде как можно настроить проект на своем домене, так чтоо я думаю домен будет полезен. для примера, на <a href="https://1.marura.eu.cc">1.marura.eu.cc</a> я привязал игру, которая на vercel. именно этот основной домен я спокойно переназначу тебе на твой проект. пусть в новом году будут лучше нейронки, больше встреч с друзьями, больше любви и бесконечный запас сил, кофе и энергетиков (бесплатных конечно же). с наступающим!!
+    </p>
+    <button class="btn" onclick="alert('если ты все это прочитала, напиши мне в тг, помогу настроить домен для проекта грока)')">
+      подарочек
+    </button>
+  </div>
+
+</body>
+</html>
